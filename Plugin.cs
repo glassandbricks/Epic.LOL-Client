@@ -1,7 +1,7 @@
 ﻿using BepInEx;
 using UnityEngine;
 
-namespace StupidTemplate
+namespace epiclol
 {
     [System.ComponentModel.Description(PluginInfo.Description)]
     [BepInPlugin(PluginInfo.GUID, PluginInfo.Name, PluginInfo.Version)]
